@@ -1,0 +1,1 @@
+export default function TY(){return (<div>Thanks</div>)}
